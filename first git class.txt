@@ -1,0 +1,3 @@
+git init dami class
+git init folder 
+git init exercise
